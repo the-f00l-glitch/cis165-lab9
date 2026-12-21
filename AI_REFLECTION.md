@@ -1,0 +1,4 @@
+- **Tools:** Used an AI assistant to draft the initial `reverse_array.cpp` structure, `README.md` outline, and test table format after outlining the plan.
+- **Decision:** Kept the explicit `temp`-variable swap inside the loop and computed `opposite_index` in a named variable rather than using `std::swap` or inline arithmetic, matching the lab's no-library-swap rule and readability goals.
+- **Specific check:** [Replace with your actual test or compiler check after running—for example, comparing the printed output of `[1, 2, 3, 4]` against `[4, 3, 2, 1]` or confirming zero warnings under `-Wall -Wextra`.]
+- **Learning:** I can now write an in-place midpoint swap loop and verify boundary cases like size `1`. I still need more practice writing clean, repeatable test harnesses for `rand()`-based C++ programs without leaving temporary test edits behind.
